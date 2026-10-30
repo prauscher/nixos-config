@@ -41,6 +41,10 @@
       extraEnv = ''
         $env.config.buffer_editor = "nano";
         $env.config.show_banner = false;
+        # do not mix history between shells
+        $env.config.history.file_format = "sqlite";
+        $env.config.history.isolation = true;
+
         $env.LANG = "de_DE.UTF-8";
       '';
     };
