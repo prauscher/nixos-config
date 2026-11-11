@@ -63,7 +63,6 @@
       eog
       mpv
       gedit
-      vscode
       alacritty
       nextcloud-client
       gnome-secrets
