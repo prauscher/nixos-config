@@ -435,6 +435,7 @@
     services.mako = {
       enable = true;
       settings = {
+        output = "eDP-1";
         font = "Roboto 14";
         background-color = "#000000cc";
         text-color = "#338833ff";
