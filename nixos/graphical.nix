@@ -181,7 +181,7 @@
         "--release Print" = ''exec 'file="/tmp/screen-$(date +%Y%m%d-%H%M%S).png"; ${pkgs.grim}/bin/grim -g "$(${pkgs.slurp}/bin/slurp)" "$file"; ${pkgs.eog}/bin/eog "$file"' '';
       };
       config.startup = [
-        { always = true; command = "${pkgs.waybar}/bin/waybar"; }
+        { command = "${pkgs.waybar}/bin/waybar"; }
         # not setting directly due to https://github.com/nix-community/home-manager/issues/5311
         { always = true; command = ''${pkgs.sway}/bin/swaymsg output "*" bg "/home/prauscher/Nextcloud/wallpapers/bula26_sterne.jpg" fill''; }
         { command = "${pkgs.mako}/bin/mako"; }
