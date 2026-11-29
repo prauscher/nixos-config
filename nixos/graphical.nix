@@ -491,12 +491,12 @@
               status = "disable";
             }
             {
-              criteria = "Dell Inc. DELL U2415 7MT019AB0YPU";
+              criteria = "Dell Inc. DELL U2415 XKV0P9BI1A6L";
               status = "enable";
               position = "0,0";
             }
             {
-              criteria = "Dell Inc. DELL U2415 XKV0P9BI1A6L";
+              criteria = "Dell Inc. DELL U2415 7MT019AB0YPU";
               status = "enable";
               position = "1920,0";
             }
