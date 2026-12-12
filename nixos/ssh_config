@@ -11,7 +11,7 @@ User root
 Host cloud-server.thw-darmstadt.de
 User root
 
-Host ap*.thw-darmstadt.de ffda-*.prauscher.de *.nodes.ffda.io
+Host ap*.thw-darmstadt.de *.nodes.ffda.io
 User root
 
 Host howard.prauscher.de
