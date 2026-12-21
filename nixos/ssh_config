@@ -5,8 +5,13 @@ AddKeysToAgent yes
 EnableEscapeCommandline yes
 NoHostAuthenticationForLocalhost yes
 
+# router k15
 Host 172.22.121.1
 User root
+
+# monitor thw
+Host 172.31.15.6
+User manager
 
 Host cloud-server.thw-darmstadt.de
 User root
