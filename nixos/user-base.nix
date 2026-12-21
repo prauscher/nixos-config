@@ -38,6 +38,8 @@
     };
     programs.nushell = {
       enable = true;
+      # default since 26.11
+      loadSessionVariables = true;
       extraEnv = ''
         $env.config.buffer_editor = "nano";
         $env.config.show_banner = false;
