@@ -27,13 +27,24 @@
   # auto upgrade
   system.autoUpgrade = {
     enable = true;
-    flake = inputs.self.outPath;
+    flake = "/home/prauscher/nixos-config";
     flags = [
-      "-L"  # print build logs
+      "--print-build-logs"
+      "--commit-lock-file"
     ];
     dates = "02:00";
     randomizedDelaySec = "45min";
     runGarbageCollection = true;
+  };
+  environment.etc."gitconfig".text = ''
+      [safe]
+        directory = /home/prauscher/nixos-config
+    '';
+  systemd.services.nixos-upgrade.environment = {
+    GIT_AUTHOR_NAME = "NixOS Auto-upgrade";
+    GIT_AUTHOR_EMAIL = "root@nixos.prauscher.de";
+    GIT_COMMITTER_NAME = "NixOS Auto-upgrade";
+    GIT_COMMITTER_EMAIL = "root@nixos.prauscher.de";
   };
 
   nix.gc = {
