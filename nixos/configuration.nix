@@ -40,11 +40,18 @@
       [safe]
         directory = /home/prauscher/nixos-config
     '';
-  systemd.services.nixos-upgrade.environment = {
-    GIT_AUTHOR_NAME = "NixOS Auto-upgrade";
-    GIT_AUTHOR_EMAIL = "root@nixos.prauscher.de";
-    GIT_COMMITTER_NAME = "NixOS Auto-upgrade";
-    GIT_COMMITTER_EMAIL = "root@nixos.prauscher.de";
+  systemd.services.nixos-upgrade = {
+    # restart when waking up after standby with wifi not (yet) connected
+    serviceConfig = {
+       Restart = "on-failure";
+       RestartSec = "30s";
+    };
+    environment = {
+      GIT_AUTHOR_NAME = "NixOS Auto-upgrade";
+      GIT_AUTHOR_EMAIL = "root@nixos.prauscher.de";
+      GIT_COMMITTER_NAME = "NixOS Auto-upgrade";
+      GIT_COMMITTER_EMAIL = "root@nixos.prauscher.de";
+    };
   };
 
   nix.gc = {
