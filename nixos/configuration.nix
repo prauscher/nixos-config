@@ -28,8 +28,13 @@
   system.autoUpgrade = {
     enable = true;
     flake = "/home/prauscher/nixos-config";
+    upgrade = false;
     flags = [
       "--print-build-logs"
+      "--update-input"
+      "home-manager"
+      "--update-input"
+      "nixpkgs"
       "--commit-lock-file"
     ];
     dates = "02:00";
